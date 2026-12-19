@@ -1,182 +1,269 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-18T17:25:27+00:00",
+  "last_updated": "2026-12-19T03:57:30+00:00",
   "sources_checked": 4,
   "sources_succeeded": 4,
   "minimum_sources_required": 2,
-  "total_discovered": 72,
-  "total_cross_listed": 11,
+  "total_discovered": 83,
+  "total_cross_listed": 14,
   "codes": [
     {
       "code": "BOARDWALK",
       "reward": "Ring of Flames",
       "scope": "Mansion of Wonder",
       "status": "reported_active_unverified",
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     },
     {
       "code": "FXARTIST",
       "reward": "Artist Backpack",
       "scope": "Mansion of Wonder",
       "status": "reported_active_unverified",
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     },
     {
       "code": "GLIMMER",
       "reward": "Head Slime",
       "scope": "Mansion of Wonder",
       "status": "reported_active_unverified",
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     },
     {
       "code": "SPIDERCOLA",
       "reward": "Spider Cola shoulder accessory",
       "scope": "global",
       "status": "reported_active_unverified",
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     },
     {
       "code": "DIY",
       "reward": "Kinetic Staff",
       "scope": "Island of Move",
       "status": "reported_active_unverified",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     },
     {
       "code": "GETMOVING",
       "reward": "Speedy Shades",
       "scope": "Island of Move",
       "status": "reported_active_unverified",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     },
     {
       "code": "PARTICLEWIZARD",
       "reward": "Tome of the Magus",
       "scope": "Mansion of Wonder",
       "status": "reported_active_unverified",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     },
     {
       "code": "SETTINGTHESTAGE",
       "reward": "Build It Backpack",
+      "scope": "Island of Move",
+      "status": "reported_active_unverified",
+      "source_count": 3,
+      "sources": [
+        {
+          "source": "GamesRadar",
+          "url": "https://www.gamesradar.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "TheTechBasket",
+          "url": "https://www.thetechbasket.com/promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        }
+      ],
+      "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
+    },
+    {
+      "code": "THINGSGOBOOM",
+      "reward": "Ghastly Aura",
+      "scope": "Mansion of Wonder",
+      "status": "reported_active_unverified",
+      "source_count": 3,
+      "sources": [
+        {
+          "source": "GamesRadar",
+          "url": "https://www.gamesradar.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "iGeeksBlog",
+          "url": "https://www.igeeksblog.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        }
+      ],
+      "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
+    },
+    {
+      "code": "STRIKEAPOSE",
+      "reward": "Hustle Hat",
       "scope": "Island of Move",
       "status": "reported_active_unverified",
       "source_count": 2,
@@ -184,37 +271,58 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
-          "source": "TheTechBasket",
-          "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     },
     {
-      "code": "THINGSGOBOOM",
-      "reward": "Ghastly Aura",
-      "scope": "Mansion of Wonder",
+      "code": "VICTORYLAP",
+      "reward": "Cardio Cans",
+      "scope": "Island of Move",
       "status": "reported_active_unverified",
       "source_count": 2,
       "sources": [
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
-          "source": "iGeeksBlog",
-          "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
+    },
+    {
+      "code": "WORLDALIVE",
+      "reward": "Crystalline Companion",
+      "scope": "Island of Move",
+      "status": "reported_active_unverified",
+      "source_count": 2,
+      "sources": [
+        {
+          "source": "GamesRadar",
+          "url": "https://www.gamesradar.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        },
+        {
+          "source": "CouponVPS",
+          "url": "https://couponvps.com/roblox-promo-codes/",
+          "observed_at": "2026-12-19T03:57:29+00:00"
+        }
+      ],
+      "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     },
     {
       "code": "IN-GAME",
@@ -226,16 +334,16 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     },
     {
       "code": "SMYTHSCAT2021",
@@ -247,16 +355,16 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-18T17:25:26+00:00"
+          "observed_at": "2026-12-19T03:57:29+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-18T17:25:27+00:00"
+      "first_seen_in_this_run": "2026-12-19T03:57:30+00:00"
     }
   ],
   "source_health": [
@@ -265,9 +373,9 @@
       "url": "https://www.gamesradar.com/roblox-promo-codes/",
       "success": true,
       "http_status": 200,
-      "candidate_count": 24,
+      "candidate_count": 25,
       "error": null,
-      "fetched_at": "2026-12-18T17:25:26+00:00"
+      "fetched_at": "2026-12-19T03:57:29+00:00"
     },
     {
       "name": "iGeeksBlog",
@@ -276,7 +384,7 @@
       "http_status": 200,
       "candidate_count": 48,
       "error": null,
-      "fetched_at": "2026-12-18T17:25:26+00:00"
+      "fetched_at": "2026-12-19T03:57:29+00:00"
     },
     {
       "name": "TheTechBasket",
@@ -285,16 +393,16 @@
       "http_status": 200,
       "candidate_count": 15,
       "error": null,
-      "fetched_at": "2026-12-18T17:25:26+00:00"
+      "fetched_at": "2026-12-19T03:57:29+00:00"
     },
     {
       "name": "CouponVPS",
       "url": "https://couponvps.com/roblox-promo-codes/",
       "success": true,
       "http_status": 200,
-      "candidate_count": 0,
+      "candidate_count": 22,
       "error": null,
-      "fetched_at": "2026-12-18T17:25:27+00:00"
+      "fetched_at": "2026-12-19T03:57:29+00:00"
     }
   ],
   "important_note": "Cross-source agreement does not prove a code is redeemable. Roblox promo codes can expire and must be tested on Roblox. Codes for Island of Move and Mansion of Wonder are redeemed inside those experiences, not on the global promo page."
