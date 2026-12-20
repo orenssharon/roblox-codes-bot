@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-20T03:45:37+00:00",
+  "last_updated": "2026-12-20T16:52:11+00:00",
   "sources_checked": 4,
   "sources_succeeded": 4,
   "minimum_sources_required": 2,
-  "total_discovered": 82,
+  "total_discovered": 81,
   "total_cross_listed": 14,
   "codes": [
     {
@@ -17,26 +17,26 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "FXARTIST",
@@ -48,26 +48,26 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "GLIMMER",
@@ -79,26 +79,26 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "SPIDERCOLA",
@@ -110,26 +110,26 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "DIY",
@@ -141,21 +141,21 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "GETMOVING",
@@ -167,21 +167,21 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "PARTICLEWIZARD",
@@ -193,21 +193,21 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "SETTINGTHESTAGE",
@@ -219,21 +219,21 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "THINGSGOBOOM",
@@ -245,21 +245,21 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "STRIKEAPOSE",
@@ -271,16 +271,16 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "VICTORYLAP",
@@ -292,16 +292,16 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "WORLDALIVE",
@@ -313,16 +313,16 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "CouponVPS",
           "url": "https://couponvps.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:09+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "IN-GAME",
@@ -334,16 +334,16 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "TheTechBasket",
           "url": "https://www.thetechbasket.com/promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     },
     {
       "code": "SMYTHSCAT2021",
@@ -355,16 +355,16 @@
         {
           "source": "GamesRadar",
           "url": "https://www.gamesradar.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         },
         {
           "source": "iGeeksBlog",
           "url": "https://www.igeeksblog.com/roblox-promo-codes/",
-          "observed_at": "2026-12-20T03:45:36+00:00"
+          "observed_at": "2026-12-20T16:52:08+00:00"
         }
       ],
       "verification": "Cross-listed by multiple editorial sources; not directly verified with Roblox redemption.",
-      "first_seen_in_this_run": "2026-12-20T03:45:37+00:00"
+      "first_seen_in_this_run": "2026-12-20T16:52:11+00:00"
     }
   ],
   "source_health": [
@@ -375,7 +375,7 @@
       "http_status": 200,
       "candidate_count": 25,
       "error": null,
-      "fetched_at": "2026-12-20T03:45:36+00:00"
+      "fetched_at": "2026-12-20T16:52:08+00:00"
     },
     {
       "name": "iGeeksBlog",
@@ -384,16 +384,16 @@
       "http_status": 200,
       "candidate_count": 48,
       "error": null,
-      "fetched_at": "2026-12-20T03:45:36+00:00"
+      "fetched_at": "2026-12-20T16:52:08+00:00"
     },
     {
       "name": "TheTechBasket",
       "url": "https://www.thetechbasket.com/promo-codes/",
       "success": true,
       "http_status": 200,
-      "candidate_count": 14,
+      "candidate_count": 13,
       "error": null,
-      "fetched_at": "2026-12-20T03:45:36+00:00"
+      "fetched_at": "2026-12-20T16:52:08+00:00"
     },
     {
       "name": "CouponVPS",
@@ -402,7 +402,7 @@
       "http_status": 200,
       "candidate_count": 22,
       "error": null,
-      "fetched_at": "2026-12-20T03:45:36+00:00"
+      "fetched_at": "2026-12-20T16:52:09+00:00"
     }
   ],
   "important_note": "Cross-source agreement does not prove a code is redeemable. Roblox promo codes can expire and must be tested on Roblox. Codes for Island of Move and Mansion of Wonder are redeemed inside those experiences, not on the global promo page."
